@@ -1,3 +1,3 @@
 Welcome to the Multirotor wiki!
 
-[[Linux-toolchain-setup]]
+To setup the toolchain on Linux: [[Linux-toolchain-setup]]
