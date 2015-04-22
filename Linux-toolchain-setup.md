@@ -56,7 +56,17 @@ To download, compile and install do the following:
 - run make
 - run sudo make install
 
-- test connection to the board: sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg
+
+openocd test
+----------------------
+
+If you run on VirtualBox, plug in the development board and enable the ST-Link USB connection:
+
+1. In the running VirtualBox window, go to the menubar --> Devices --> USB Devices --> ST Microelectronics ... ST Link
+
+2. Now, the ST Link interface should be available from inside VirtualBox
+
+3. Test connection to the board: sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg
 
 openocd programming
 -------------------------
