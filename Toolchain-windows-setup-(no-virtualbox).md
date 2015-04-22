@@ -53,7 +53,7 @@ If you have not install git do it at http://git-scm.com/.
 
 1. Open a cmd at [path]\multirotor
 2. Type git clone https://github.com/multirotor/Multirotor
-3. Type git co blinkWindows
+3. Type git checkout blinkWindows
 
 ## Building
 
