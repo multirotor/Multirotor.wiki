@@ -1,7 +1,7 @@
 THIS PAGE IS UNDER CONSTRUCTION, THE SETUP GUIDE IS NOT FINISHED YET!
 
 # Installations
-This installation guide assumes that you have a folder called "multirotor". In this guide we put it under C:\multirotor. This will be denoted with [path]\multirotor. Also create a downloads folder within this folder so you have a structure like this: <path>\multirotor\downloads. Put all downloads to this folder so you have them in a single place.
+This installation guide assumes that you have a folder called "multirotor". In this guide we put it under C:\multirotor. This will be denoted with [path]\multirotor. Also create a downloads folder within this folder so you have a structure like this: [path]\multirotor\downloads. Put all downloads to this folder so you have them in a single place.
 
 ## ST-link drivers
 Download: 
@@ -11,17 +11,17 @@ Install it, just follow the default guide.
 ## GCC-ARM
 Download gcc-arm-none-eabi-4_9-2015q1-20150306-win32.zip 
 https://launchpad.net/gcc-arm-embedded/+download
-Extract it to <path>\multirotor
+Extract it to [path]\multirotor
 
 ## Openocd 0.9
 Download openocd-0.9.0-dev-150204220259 
 http://www.freddiechopin.info/download/category/10-openocd-dev/
-Extract it to <path>\multirotor
+Extract it to [path]\multirotor
 
 ## Make
 Download binaries (zip folder)
 http://gnuwin32.sourceforge.net/packages/make.htm
-Extract to <path>\multirotor
+Extract to [path]\multirotor
 
 ## Adding to Path
 Now we need to add some environment variables.
@@ -30,11 +30,11 @@ Now we need to add some environment variables.
 2. Choose advanced system settings
 3. Choose environment variables
 4. Click on the new button under System variables
-5. Enter GCC as variable name and <path>\multirotor\
+5. Enter GCC as variable name and [path]\multirotor\
 6. Do step 4 again
-7. Enter MAKE as variable name and <path>\multirotor\
+7. Enter MAKE as variable name and [path]\multirotor\
 8. Do step 4 again
-9. Enter OPENOCD as variable name and <path>\multirotor\
+9. Enter OPENOCD as variable name and [path]\multirotor\
 10. Scroll to Path in the system variables list and click edit 
 11. In the end of the value field add ;${GCC};${MAKE};{OPENOCD};
 12. Click ok, ok and ok (to finish the work here)
@@ -49,14 +49,14 @@ Now we need to add some environment variables.
 ## Getting the blink led source
 If you have not install git do it at http://git-scm.com/.
 
-1. Open a cmd at <path>\multirotor
+1. Open a cmd at [path]\multirotor
 2. Type git clone https://github.com/multirotor/Multirotor
 3. Type git co blinkWindows
 
 ## Building
 
 1. Connect the board
-2. Open cmd in <path>\multirotor
+2. Open cmd in [path]\multirotor
 3. Type make and enter
 4. Type ocd.bat and enter
 5. Go to control panel->programs->Turn Windows features on or off
@@ -65,7 +65,7 @@ If you have not install git do it at http://git-scm.com/.
 8. Open cmd anyhwere
 9. Type "telnet localhost 4444"
 10. Type "reset halt"
-11. Type "flash write_image erase <path>/blink/build/blinkled.elf"
+11. Type "flash write_image erase [path]/blink/build/blinkled.elf"
 Example: flash write_image erase C:/Multirotor/blinkRepo/Multirotor/build/blinkled.elf
 12. Type "reset run"
 13. Now the green led should blink! 
