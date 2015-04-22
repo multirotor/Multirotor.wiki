@@ -67,8 +67,7 @@ If you have not install git do it at http://git-scm.com/.
 8. Open cmd anyhwere
 9. Type "telnet localhost 4444"
 10. Type "reset halt"
-11. Type "flash write_image erase [path]/blink/build/blinkled.elf"
-Example: flash write_image erase C:/Multirotor/blinkRepo/Multirotor/build/blinkled.elf
+11. Type "flash write_image erase [path]/multirotor/Multirotor/blink/build/blinkled.elf"
 12. Type "reset run"
 13. Now the green led should blink! 
 
