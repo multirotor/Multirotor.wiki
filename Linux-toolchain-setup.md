@@ -50,6 +50,9 @@ To download, compile and install do the following:
 - install libusb (sudo apt-get install libusb-1.0-0-dev)
 - run ./bootstrap
 - run ./configure --verbose --enable-maintainer-mode --enable-stlink
+
+  in case that you run into an error, install libtcl8.5
+
 - run make
 - run sudo make install
 
