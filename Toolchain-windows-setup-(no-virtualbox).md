@@ -32,9 +32,9 @@ Now we need to add some environment variables.
 4. Click on the new button under System variables
 5. Enter GCC as variable name and [path]\multirotor\gcc-arm-none-eabi-4_9-2015q1-20150306-win32\bin
 6. Do step 4 again
-7. Enter MAKE as variable name and [path]\multirotor\
+7. Enter MAKE as variable name and [path]\multirotor\make-3.81-bin\bin
 8. Do step 4 again
-9. Enter OPENOCD as variable name and [path]\multirotor\
+9. Enter OPENOCD as variable name and [path]\multirotor\openocd-0.9.0-dev-150204220259\openocd-0.9.0-dev-150204220259\bin
 10. Scroll to Path in the system variables list and click edit 
 11. In the end of the value field add ;${GCC};${MAKE};{OPENOCD};
 12. Click ok, ok and ok (to finish the work here)
