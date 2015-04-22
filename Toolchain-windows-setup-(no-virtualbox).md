@@ -30,7 +30,7 @@ Now we need to add some environment variables.
 2. Choose advanced system settings
 3. Choose environment variables
 4. Click on the new button under System variables
-5. Enter GCC as variable name and [path]\multirotor\
+5. Enter GCC as variable name and [path]\multirotor\gcc-arm-none-eabi-4_9-2015q1-20150306-win32\bin
 6. Do step 4 again
 7. Enter MAKE as variable name and [path]\multirotor\
 8. Do step 4 again
