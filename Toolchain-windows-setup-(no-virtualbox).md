@@ -1,7 +1,7 @@
 THIS PAGE IS UNDER CONSTRUCTION, THE SETUP GUIDE IS NOT FINISHED YET!
 
 # Installations
-This installation guide assumes that you have a folder called "multirotor". In this guide we put it under C:\multirotor. This will be denoted with <path>\multirotor. Also create a downloads folder within this folder so you have a structure like this: <path>\multirotor\downloads. Put all downloads to this folder so you have them in a single place.
+This installation guide assumes that you have a folder called "multirotor". In this guide we put it under C:\multirotor. This will be denoted with [path]\multirotor. Also create a downloads folder within this folder so you have a structure like this: <path>\multirotor\downloads. Put all downloads to this folder so you have them in a single place.
 
 ## ST-link drivers
 Download: 
