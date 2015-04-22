@@ -68,10 +68,5 @@ If you run on VirtualBox, plug in the development board and enable the ST-Link U
 
 3. Test connection to the board: sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg
 
-openocd programming
--------------------------
-
-sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg -c "program <compiled elf file> verify reset exit"
-
 
 
