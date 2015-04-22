@@ -2,6 +2,8 @@ THIS PAGE IS UNDER CONSTRUCTION, THE SETUP GUIDE IS NOT FINISHED YET!
 
 # Installations
 
+A recommendation is to create a folder named Multirotor somewhere on your PC to gather everything.
+
 ## ST-link drivers
 Download and install:
 https://developer.mbed.org/teams/ST/wiki/ST-Link-Driver
