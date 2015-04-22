@@ -12,6 +12,8 @@ Install it, just follow the default guide.
 Download gcc-arm-none-eabi-4_9-2015q1-20150306-win32.zip 
 https://launchpad.net/gcc-arm-embedded/+download
 Extract it to [path]\multirotor
+Go to [path]\multirotor\openocd-0.9.0-dev-150204220259\bin
+Change name of openocd-0.9.0-dev-..... to opeonocd
 
 ## Openocd 0.9
 Download openocd-0.9.0-dev-150204220259 
@@ -19,9 +21,9 @@ http://www.freddiechopin.info/download/category/10-openocd-dev/
 Extract it to [path]\multirotor
 
 ## Make
-Download binaries (zip folder)
+Download "Complete package, except sources"	
 http://gnuwin32.sourceforge.net/packages/make.htm
-Extract to [path]\multirotor
+Install it to [path]\multirotor, dont remove GnuWin32 that it adds.
 
 ## Adding to Path
 Now we need to add some environment variables.
@@ -36,7 +38,7 @@ Now we need to add some environment variables.
 8. Do step 4 again
 9. Enter OPENOCD as variable name and [path]\multirotor\openocd-0.9.0-dev-150204220259\openocd-0.9.0-dev-150204220259\bin
 10. Scroll to Path in the system variables list and click edit 
-11. In the end of the value field add ;${GCC};${MAKE};${OPENOCD};
+11. In the end of the value field add ;%GCC%;%MAKE%;%OPENOCD%;
 12. Click ok, ok and ok (to finish the work here)
 
 ## Testing our environment variables
