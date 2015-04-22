@@ -2,24 +2,27 @@ THIS PAGE IS UNDER CONSTRUCTION, THE SETUP GUIDE IS NOT FINISHED YET!
 
 # Installations
 
-A recommendation is to create a folder named Multirotor somewhere on your PC to gather everything.
+This installation guide assumes that you have a folder called "multirotor". In this guide we put it under C:\multirotor. This will be denoted with <path>\multirotor. Also create a downloads folder within this folder so you have a structure like this: <path>\multirotor\downloads. Put all downloads to this folder so you have them in a single place.
 
 ## ST-link drivers
-Download and install:
+Download: 
 https://developer.mbed.org/teams/ST/wiki/ST-Link-Driver
+Install it, just follow the default guide.
 
 ## GCC-ARM
 Download gcc-arm-none-eabi-4_9-2015q1-20150306-win32.zip 
 https://launchpad.net/gcc-arm-embedded/+download
+Extract it to <path>\multirotor
 
 ## Openocd 0.9
 Download openocd-0.9.0-dev-150204220259 
-Extract folder wherever you want.
 http://www.freddiechopin.info/download/category/10-openocd-dev/
+Extract it to <path>\multirotor
 
 ## Make
 Download binaries (zip folder)
 http://gnuwin32.sourceforge.net/packages/make.htm
+Extract to <path>\multirotor
 
 ----Building and compiling
 
