@@ -15,7 +15,12 @@ Programming the Board
 openocd programming
 -------------------------
 
+Linux
+~~~~~~~~~~~~~~
+
 sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg -c "program *compiled elf file* verify reset exit"
+
+
 
 Attaching sensors and using I/O pins
 ========================================
