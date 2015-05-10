@@ -72,8 +72,7 @@ libopencm3
 ---------------------
 
 - Follow instructions on http://libopencm3.org/wiki/Downloads
-- Copy the /include/libopencm3 folder to /usr/local/include
-- Copy the compiled library file from /lib/libopencm3_stm32f4.a to /usr/local/lib
+- CAUTION: The libraries and header files will be installed at /usr/local/arm-none-eabi, not in /usr/local/...  !
 
 Documentation: https://libopencm3.github.io/docs/latest/stm32f4/html/
 
