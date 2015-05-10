@@ -13,6 +13,7 @@ Building
 ===========================
 
 - make a "build" directory in the Mutirotor directory <code>mkdir build</code> (see out-of-source builds, http://voices.canonical.com/jussi.pakkanen/2013/04/16/why-you-should-consider-using-separate-build-directories/)
+- switch to the build directory: <code>cd build</code>
 - run <code>cmake ../</code> to run the cmake script CMakeLists.txt in the Multirotor directory
 - run <code>make</code>
 - now you can program the board with the binary file compiled in the build directory
