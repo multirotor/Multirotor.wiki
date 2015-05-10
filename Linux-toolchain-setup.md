@@ -68,5 +68,13 @@ If you run on VirtualBox, plug in the development board and enable the ST-Link U
 
 3. Test connection to the board: sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg
 
+libopencm3
+---------------------
+
+- Follow instructions on http://libopencm3.org/wiki/Downloads
+- Copy the /include/libopencm3 folder to /usr/local/include
+- Copy the compiled library file from /lib/libopencm3_stm32f4.a to /usr/local/lib
+
+Documentation: https://libopencm3.github.io/docs/latest/stm32f4/html/
 
 
