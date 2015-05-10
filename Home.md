@@ -9,6 +9,12 @@ The two most common OSes are Windows and Linux. To be able to develop for ST32 c
 - [[Toolchain-windows-setup-(no-virtualbox)]]
 
 
+Building
+===========================
+
+- make a "build" directory in the Mutirotor directory <code>mkdir build</code> (see out-of-source builds, http://voices.canonical.com/jussi.pakkanen/2013/04/16/why-you-should-consider-using-separate-build-directories/)
+
+
 Programming the Board
 =============================
 
