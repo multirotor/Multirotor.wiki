@@ -38,3 +38,18 @@ Attaching sensors and using I/O pins
 ----------------------
 
 Not all pins are 5V tolerant! See here: http://developer.mbed.org/blog/entry/Hands-on-ST-Nucleo-board-with-a-shield/
+
+Debugging
+=========================================
+
+Using GDB
+---------------------
+
+ARM Eclipse Plugin with OpenOCD debugging
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- Follow http://gnuarmeclipse.livius.net/blog/plugins-install/
+- Select the "GNU ARM C/C++ OpenOCD debugging" plugin in the install dialogue
+- When configuring GDB in Eclipse, change the line "${cross_prefix}gdb${cross_suffix}" in GDB Client Setup to "arm-none-eabi-gdb"
+- Change the Config Options into "-f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg"
+
