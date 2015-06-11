@@ -46,8 +46,8 @@ Using GDB
 ---------------------
 
 ARM Eclipse Plugin with OpenOCD debugging
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+- Install GDB: sudo apt-get install gdb-arm-none-eabi
 - Follow http://gnuarmeclipse.livius.net/blog/plugins-install/
 - Select the "GNU ARM C/C++ OpenOCD debugging" plugin in the install dialogue
 - When configuring GDB in Eclipse, change the line "${cross_prefix}gdb${cross_suffix}" in GDB Client Setup to "arm-none-eabi-gdb"
