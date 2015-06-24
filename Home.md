@@ -20,18 +20,19 @@ Building
 
 Do the following first for the libi2cwrapper library, then for the Multirotor repo:
 
-- create a "build" directory in the Mutirotor directory <code>mkdir build</code> (see out-of-source builds, http://voices.canonical.com/jussi.pakkanen/2013/04/16/why-you-should-consider-using-separate-build-directories/)
-- run <code>autoreconf --install</code> in the Multirotor directory
+- run <code>autoreconf --install</code> in the repo top directory
+- create a "build" directory in the top directory <code>mkdir build</code> (see out-of-source builds, http://voices.canonical.com/jussi.pakkanen/2013/04/16/why-you-should-consider-using-separate-build-directories/)
 - switch to the build directory: <code>cd build</code>
 - run <code>../configure  --host=arm-none-eabi</code>
 - run <code>make</code>
 - run <code>make install</code>
 
-- now you can program the board with the binary file compiled in the build directory
-
-
 Programming the Board
 =============================
+
+You can program the board with the binary file compiled in the build directory.
+It is called flight_ctrl as of now. Replace *compiled elf file* with that name.
+
 
 openocd programming
 -------------------------
