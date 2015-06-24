@@ -9,13 +9,24 @@ The two most common OSes are Windows and Linux. To be able to develop for ST32 c
 - [[Toolchain-windows-setup-(no-virtualbox)]]
 
 
+Clone the Repos
+====================
+
+- clone libi2cwrapper: <code>git clone https://github.com/mpruscha/libi2c_wrapper.git</clone>
+- clone Multirotor: <code>git clone https://github.com/multirotor/Multirotor.git</clone>
+
 Building
 ===========================
 
-- make a "build" directory in the Mutirotor directory <code>mkdir build</code> (see out-of-source builds, http://voices.canonical.com/jussi.pakkanen/2013/04/16/why-you-should-consider-using-separate-build-directories/)
+Do the following first for the libi2cwrapper library, then for the Multirotor repo:
+
+- create a "build" directory in the Mutirotor directory <code>mkdir build</code> (see out-of-source builds, http://voices.canonical.com/jussi.pakkanen/2013/04/16/why-you-should-consider-using-separate-build-directories/)
+- run <code>autoreconf --install</code>
 - switch to the build directory: <code>cd build</code>
-- run <code>cmake ../</code> to run the cmake script CMakeLists.txt in the Multirotor directory
+- run <code>../configure  --host=arm-none-eabi</code>
 - run <code>make</code>
+- run <code>make install</code>
+
 - now you can program the board with the binary file compiled in the build directory
 
 
