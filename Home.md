@@ -21,7 +21,7 @@ Building
 Do the following first for the libi2cwrapper library, then for the Multirotor repo:
 
 - create a "build" directory in the Mutirotor directory <code>mkdir build</code> (see out-of-source builds, http://voices.canonical.com/jussi.pakkanen/2013/04/16/why-you-should-consider-using-separate-build-directories/)
-- run <code>autoreconf --install</code>
+- run <code>autoreconf --install</code> in the Multirotor directory
 - switch to the build directory: <code>cd build</code>
 - run <code>../configure  --host=arm-none-eabi</code>
 - run <code>make</code>
