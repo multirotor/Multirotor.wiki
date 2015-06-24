@@ -31,7 +31,7 @@ Programming the Board
 =============================
 
 You can program the board with the binary file compiled in the build directory.
-It is called flight_ctrl as of now. Replace *compiled elf file* with that name.
+It is called flight_ctrl as of now.
 
 
 openocd programming
@@ -39,7 +39,7 @@ openocd programming
 
 Linux
 
-sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg -c "program *compiled elf file* verify reset exit"
+sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg -c "program flight_ctrl verify reset exit"
 
 
 
