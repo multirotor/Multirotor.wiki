@@ -48,6 +48,7 @@ To download, compile and install do the following:
 - install libtool (sudo apt-get install libtool)
 - install autotools (sudo apt-get install autoconf)
 - install libusb (sudo apt-get install libusb-1.0-0-dev)
+- [(Amir): I needed to install pkg-config (sudo apt-get install pkg-config)]
 - run ./bootstrap
 - run ./configure --verbose --enable-maintainer-mode --enable-stlink
 
