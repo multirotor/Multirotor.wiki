@@ -69,6 +69,8 @@ If you run on VirtualBox, plug in the development board and enable the ST-Link U
 
 3. Test connection to the board: sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg
 
+4. If this does not work install the ST-link drivers on your host machine (http://www.st.com/web/en/catalog/tools/PF260219). Then repeat step 1-3.
+
 libopencm3
 ---------------------
 
