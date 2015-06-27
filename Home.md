@@ -41,6 +41,38 @@ Linux
 
 sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg -c "program flight_ctrl verify reset exit"
 
+Eclipse environement
+====================
+
+To import the project to eclipse following following steps:
+
+1. Go to File->Import->C/C++->Existing code as Autotools project
+2. Click finish
+
+To be able to build inside Eclipse you need to do following adjustment:
+
+1. Hit Ctrl-shift-r
+2. Type in "MakeFile.am"
+3. Click open (or just hit enter)
+4. Edit the line "flight_ctrl_LDFLAGS = -T ../src/STM32F411RE_FLASH.ld" to "flight_ctrl_LDFLAGS = -T src/STM32F411RE_FLASH.ld"
+5. Now hit the hammer to build (or use Ctrl-b)
+
+To be able to debug/flash using eclipse follow these steps:
+
+1. Go to Help-Install
+2. Click add and type in http://gnuarmeclipse.sourceforge.net/updates as "Location"
+3. If nothing found, click in the "Work with" bar and hit enter
+4. Make sure checkbox "GNU ARM C/C++ Cross Development Tools" is ticked
+5. Hit next and follow the install guide
+6. Click on the arrow next to the bug symbol (below menubar in eclipse)
+7. Choose "Debug configurations"
+8. Right click on "GDB Hardware Debugging" and choose new
+9. On page Main, click "Search Project..." and choose the flight_ctrl binary
+10. On page "Debugger": 
+10a. Change GDB Command to "arm-none-eabi-gdb" 
+10b. Change Port number to 2331
+
+
 
 
 Attaching sensors and using I/O pins
