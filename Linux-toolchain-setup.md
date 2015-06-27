@@ -44,7 +44,9 @@ We need to use openocd-0.9 because the 0.8 version does not support the nucleo b
 To download, compile and install do the following:
 
 - make a openocd directory, cd to it
-- do git clone git://git.code.sf.net/p/openocd/code openocd-code
+- Get openocd 0.9 from http://sourceforge.net/projects/openocd/files/openocd/0.9.0/
+- Extract it
+(- do git clone git://git.code.sf.net/p/openocd/code openocd-code)[Amir: This will give you openocd0.10 which is under development, might still work though.]
 - install libtool (sudo apt-get install libtool)
 - install autotools (sudo apt-get install autoconf)
 - install libusb (sudo apt-get install libusb-1.0-0-dev)
@@ -69,7 +71,7 @@ If you run on VirtualBox, plug in the development board and enable the ST-Link U
 
 3. Test connection to the board: sudo openocd -f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg
 
-4. If this does not work install the ST-link drivers on your host machine (http://www.st.com/web/en/catalog/tools/PF260219). Then repeat step 1-3.
+4. If this does not work install the ST-link drivers on your host machine (Windows: http://www.st.com/web/en/catalog/tools/PF260219). Then repeat step 1-3.
 
 libopencm3
 ---------------------
