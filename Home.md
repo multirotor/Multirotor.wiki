@@ -70,7 +70,8 @@ To be able to debug/flash using eclipse follow these steps:
 9. On page Main, click "Search Project..." and choose the flight_ctrl binary
 10. On page "Debugger": 
 10a. Change GDB Command to "arm-none-eabi-gdb" 
-10b. Change Port number to 2331
+10b. Change Port number to 3333
+
 
 
 
