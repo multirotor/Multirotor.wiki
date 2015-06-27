@@ -54,7 +54,7 @@ To be able to build inside Eclipse you need to do following adjustment:
 1. Hit Ctrl-shift-r
 2. Type in "MakeFile.am"
 3. Click open (or just hit enter)
-4. Edit the line "flight_ctrl_LDFLAGS = -T ../src/STM32F411RE_FLASH.ld" to "flight_ctrl_LDFLAGS = -T src/STM32F411RE_FLASH.ld"
+4. Edit the line "flight_ctrl_LDFLAGS = -T ../src/STM32F411RE_FLASH.ld" to "flight_ctrl_LDFLAGS = -T  src/STM32F411RE_FLASH.ld" (have to discover why this has to be done)
 5. Now hit the hammer to build (or use Ctrl-b)
 
 To be able to debug/flash using eclipse follow these steps:
@@ -67,11 +67,14 @@ To be able to debug/flash using eclipse follow these steps:
 6. Click on the arrow next to the bug symbol (below menubar in eclipse)
 7. Choose "Debug configurations"
 8. Right click on "GDB Hardware Debugging" and choose new
-9. On page Main, click "Search Project..." and choose the flight_ctrl binary
+9. On page Main, click "Search Project..." and choose the flight_ctrl binary (not build/flight_ctrl!)
 10. On page "Debugger": 
 10a. Change GDB Command to "arm-none-eabi-gdb" 
+10b. Change "JTAG device" to "GNU ARM openocd"
 10b. Change Port number to 3333
+11. Hit apply
 
+Now you can hopefully debug the target by hitting the bug button. This will open a new perspective that allows you to step through the code!
 
 
 
