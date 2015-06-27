@@ -76,6 +76,15 @@ To be able to debug/flash using eclipse follow these steps:
 
 Now you can hopefully debug the target by hitting the bug button. This will open a new perspective that allows you to step through the code!
 
+Further useful setup:
+
+To be able to see how registers are set during debugging you can use embsysregview, follwo these steps:
+
+1. Go to Help->Eclipse markeplace...
+2. Type in "embsysregview" and search
+3. Click install when embsysregview 0.2.5 (numbers might be updated in the future) is found
+4. Follow install guide
+5. My virtual box disk was to full so could not install it. Will continue guide when I have solved that issue...
 
 
 
