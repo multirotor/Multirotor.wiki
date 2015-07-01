@@ -110,3 +110,9 @@ ARM Eclipse Plugin with OpenOCD debugging
 - When configuring GDB in Eclipse, change the line "${cross_prefix}gdb${cross_suffix}" in GDB Client Setup to "arm-none-eabi-gdb"
 - Change the Config Options into "-f /usr/local/share/openocd/scripts/board/st_nucleo_f4.cfg"
 
+Resizing virtualbox harddrive
+===================================
+
+If you do a stupid misstake as I did and choose to little space on your virtualbox hardrive follow this guide:
+
+http://trivialproof.blogspot.se/2011/01/resizing-virtualbox-virtual-hard-disk.html
