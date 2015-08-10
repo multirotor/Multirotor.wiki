@@ -21,6 +21,10 @@ Where:
          PwmOut MotorE(TIM5, TIM_OC1, GPIOA, GPIO0, 50, 2000);
          while(1)
          {
+              MotorA.set(1100);
+              MotorA.set(1200);
+              MotorA.set(1300);
+              MotorA.set(1400);
               MotorA.set(1500);
          }
     }
