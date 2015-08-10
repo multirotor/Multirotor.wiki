@@ -1,6 +1,6 @@
 To control a speed controller we create a PwmOut-object. It takes the following parameters:
 
-PwmOut(uint32_t timer, enum tim_oc_id channel, uint32_t port, uint16_t gpio_pin, uint32_t frequency, uint16_t duty_cycle_ms)
+`PwmOut(uint32_t timer, enum tim_oc_id channel, uint32_t port, uint16_t gpio_pin, uint32_t frequency, uint16_t duty_cycle_ms)`
 
 Where:
 
@@ -31,6 +31,6 @@ Two methods are available to interface the speed controller:
 
 `void set(uint16_t value)` - Sets the duty cycle in microseconds.
 
-uint16_t get() const - Gets the last set duty cycle in microseconds.
+`uint16_t get() const` - Gets the last set duty cycle in microseconds.
 
 Supported PINs
