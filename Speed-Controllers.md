@@ -34,3 +34,8 @@ Two methods are available to interface the speed controller:
 `uint16_t get() const` - Gets the last set duty cycle in microseconds.
 
 Supported PINs
+`
+Timer    Channel    PIN    Nucleo PIN
+  3         1       PA6        D12
+  3         2       PA7        D11
+`
