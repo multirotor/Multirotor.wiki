@@ -4,7 +4,7 @@ PwmOut(uint32_t timer, enum tim_oc_id channel, uint32_t port, uint16_t gpio_pin,
 
 Where:
 
-timer - The timer of the Coretex M4 CPU that should be used. Timer 3 is used in our example.
+timer - The timer of the Cortex M4 CPU that should be used. Timer 3 is used in our example.
 
 channel - The output channel ascossiated with the given timer. Channel 1 in our case (TIM_OC1)
 
