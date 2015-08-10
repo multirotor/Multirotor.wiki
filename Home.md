@@ -116,3 +116,7 @@ Resizing virtualbox harddrive
 If you do a stupid misstake as I did and choose to little space on your virtualbox hardrive follow this guide:
 
 http://trivialproof.blogspot.se/2011/01/resizing-virtualbox-virtual-hard-disk.html
+
+Documentation
+====================================
+- [[Speed Controllers]]
