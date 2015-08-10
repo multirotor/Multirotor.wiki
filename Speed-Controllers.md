@@ -29,6 +29,8 @@ duty_cycle_ms - The on duty cycle in microseconds. 2000 in our case.
 
 Two methods are available to interface the speed controller:
 
-void set(uint16_t value) - Sets the duty cycle in microseconds.
+`void set(uint16_t value)` - Sets the duty cycle in microseconds.
 
 uint16_t get() const - Gets the last set duty cycle in microseconds.
+
+Supported PINs
