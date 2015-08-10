@@ -26,3 +26,8 @@ duty_cycle_ms - The on duty cycle in microseconds. 2000 in our case.
               MotorA.set(1500);
          }
     }
+
+Two methods are available to interface the speed controller:
+
+set - Sets the duty cycle in microseconds.
+get - Gets the last set duty cycle in microseconds.
