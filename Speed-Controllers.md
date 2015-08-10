@@ -3,6 +3,7 @@ To control a speed controller we create a PwmOut-object. It takes the following 
 PwmOut(uint32_t timer, enum tim_oc_id channel, uint32_t port, uint16_t gpio_pin, uint32_t frequency, uint16_t duty_cycle_ms)
 
 Where:
+
 timer - The timer of the Coretex M4 CPU that should be used. Timer 3 is used in our example.
 channel - The output channel ascossiated with the given timer. Channel 1 in our case (TIM_OC1)
 port - The GPIO-port where our output-pin is located. GPIOA in our example.
