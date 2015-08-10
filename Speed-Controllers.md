@@ -1,4 +1,5 @@
 To control a speed controller we create a PwmOut-object. It takes the following parameters:
+
 PwmOut(uint32_t timer, enum tim_oc_id channel, uint32_t port, uint16_t gpio_pin, uint32_t frequency, uint16_t duty_cycle_ms)
 
 Where:
