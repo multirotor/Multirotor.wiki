@@ -22,10 +22,10 @@ Where:
          while(1)
          {
               MotorA.set(1100); /* 10% Throttle */
-              MotorA.set(1200); /* 20% Throttle */
-              MotorA.set(1300); /* 30% Throttle */
-              MotorA.set(1400); /* 40% Throttle */
-              MotorA.set(1500); /* 50% Throttle */
+              MotorB.set(1200); /* 20% Throttle */
+              MotorC.set(1300); /* 30% Throttle */
+              MotorD.set(1400); /* 40% Throttle */
+              MotorE.set(1500); /* 50% Throttle */
          }
     }
 
