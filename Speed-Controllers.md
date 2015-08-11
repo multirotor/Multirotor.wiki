@@ -4,12 +4,12 @@ To control a speed controller we create a PwmOut-object. Right now it supports t
 
 Where:
 
-`timer` - The timer of the Cortex M4 CPU that should be used. Timer 3-5 are supported. Timer 3 is used in our example.  
-`channel` - The output channel ascossiated with the given timer. Channel 1 in our case (TIM_OC1)  
-`port` - The GPIO-port where our output-pin is located. GPIOA in our example.  
-`gpio_pin` - The GPIO-pin that is connected to the timer output channel. GPIO6 in our case.  
-`frequency` - The frequency in hertz. 50 Hz in our example.  
-`duty_cycle_ms` - The on duty cycle in microseconds. 1000 (0% Throttle) in our case.  
+`timer` - The timer of the Cortex M4 CPU that should be used. Timer 3-5 are supported.  
+`channel` - The output channel ascossiated with the given timer.  
+`port` - The GPIO-port where our output-pin is located.  
+`gpio_pin` - The GPIO-pin that is connected to the timer output channel.  
+`frequency` - The frequency in hertz.  
+`duty_cycle_ms` - The on duty cycle in microseconds.  
 
     #include "pwmout.h"
     int main(void)
