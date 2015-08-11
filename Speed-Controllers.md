@@ -14,18 +14,18 @@ Where:
     #include "pwmout.h"
     int main(void)
     {
-         PwmOut MotorA(TIM3, TIM_OC1, GPIOA, GPIO6, 50, 1000);
-         PwmOut MotorB(TIM3, TIM_OC2, GPIOA, GPIO7, 50, 1000);
-         PwmOut MotorC(TIM3, TIM_OC3, GPIOB, GPIO0, 50, 1000);
-         PwmOut MotorD(TIM4, TIM_OC1, GPIOB, GPIO6, 50, 1000);
-         PwmOut MotorE(TIM5, TIM_OC1, GPIOA, GPIO0, 50, 1000);
+         PwmOut MotorA(TIM3, TIM_OC1, GPIOA, GPIO6, 488, 1060);
+         PwmOut MotorB(TIM3, TIM_OC2, GPIOA, GPIO7, 488, 1000);
+         PwmOut MotorC(TIM3, TIM_OC3, GPIOB, GPIO0, 488, 1060);
+         PwmOut MotorD(TIM4, TIM_OC1, GPIOB, GPIO6, 488, 1060);
+         PwmOut MotorE(TIM5, TIM_OC1, GPIOA, GPIO0, 488, 1060);
          while(1)
          {
-              MotorA.set(1100); /* 10% Throttle */
-              MotorB.set(1200); /* 20% Throttle */
+              MotorA.set(1140); /* 10% Throttle */
+              MotorB.set(1220); /* 20% Throttle */
               MotorC.set(1300); /* 30% Throttle */
-              MotorD.set(1400); /* 40% Throttle */
-              MotorE.set(1500); /* 50% Throttle */
+              MotorD.set(1380); /* 40% Throttle */
+              MotorE.set(1460); /* 50% Throttle */
          }
     }
 
