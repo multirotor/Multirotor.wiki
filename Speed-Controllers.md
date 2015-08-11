@@ -4,7 +4,7 @@ To control a speed controller we create a PwmOut-object. Right now it supports t
 
 Where:
 
-`timer` - The timer of the Cortex M4 CPU that should be used Timer 3-5 are supported. Timer 3 is used in our example.  
+`timer` - The timer of the Cortex M4 CPU that should be used. Timer 3-5 are supported. Timer 3 is used in our example.  
 `channel` - The output channel ascossiated with the given timer. Channel 1 in our case (TIM_OC1)  
 `port` - The GPIO-port where our output-pin is located. GPIOA in our example.  
 `gpio_pin` - The GPIO-pin that is connected to the timer output channel. GPIO6 in our case.  
