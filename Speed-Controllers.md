@@ -9,7 +9,7 @@ Where:
 `port` - The GPIO-port where our output-pin is located. GPIOA in our example.  
 `gpio_pin` - The GPIO-pin that is connected to the timer output channel. GPIO6 in our case.  
 `frequency` - The frequency in hertz. 50 Hz in our example.  
-`duty_cycle_ms` - The on duty cycle in microseconds. 2000 in our case.  
+`duty_cycle_ms` - The on duty cycle in microseconds. 1000 (0% Throttle) in our case.  
 
     #include "pwmout.h"
     int main(void)
